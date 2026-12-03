@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository is archived. The parser benchmark moved to [TomasVotruba/need-for-speed](https://github.com/TomasVotruba/need-for-speed#php-parsing), where it is kept up to date.
+
 # php-parser-comparison
 
 Speed comparison of PHP parsers, run automatically in CI every 12 hours.
